@@ -278,7 +278,7 @@ Potential next steps:
 
 ## 11. Contact
 
-Created by: **[Your Name]**  
+Created by: **Hamshini**  
 Interests: SAP S/4HANA, Manufacturing Analytics, BI Engineering  
 
 Feel free to fork, experiment, or open issues for suggestions and improvements.
