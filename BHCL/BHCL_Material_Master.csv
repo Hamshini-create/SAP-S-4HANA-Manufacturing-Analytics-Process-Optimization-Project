@@ -1,0 +1,51 @@
+Material_ID,Name,Type,Plant,Reorder_Level,Current_Stock,Price
+MAT1001,Steel Casting 50mm,Consumable,BHCL-Bangalore,240,134,4655.52
+MAT1002,Aluminum Plate 5mm,Semi-finished,BHCL-Mumbai,451,200,4059.79
+MAT1003,Bronze Rod 25mm,Raw Material,BHCL-Bangalore,267,779,3203.68
+MAT1004,Cast Iron Block,Consumable,BHCL-Kolkata,93,32,4370.16
+MAT1005,Stainless Steel Sheet,Consumable,BHCL-Bangalore,211,47,4037.99
+MAT1006,Copper Wire 10mm,Semi-finished,BHCL-Kolkata,251,502,1014.19
+MAT1007,Mild Steel Pipe,Raw Material,BHCL-Kolkata,495,406,4473.54
+MAT1008,Brass Fitting,Raw Material,BHCL-Delhi,319,573,2742.78
+MAT1009,Titanium Alloy,Consumable,BHCL-Bangalore,400,727,4056.46
+MAT1010,Nickel Plate,Component,BHCL-Delhi,353,98,4490.85
+MAT1011,Zinc Coating Solution,Consumable,BHCL-Bangalore,320,683,1658.22
+MAT1012,Lubricating Oil,Consumable,BHCL-Bangalore,264,725,639.25
+MAT1013,Hydraulic Fluid,Consumable,BHCL-Delhi,301,546,1216.88
+MAT1014,Coolant Concentrate,Consumable,BHCL-Delhi,239,738,2192.83
+MAT1015,Sealant Epoxy,Semi-finished,BHCL-Bangalore,345,612,4108.27
+MAT1016,Bearing Assembly,Raw Material,BHCL-Mumbai,262,461,4317.58
+MAT1017,Coupling Unit,Semi-finished,BHCL-Kolkata,257,642,134.07
+MAT1018,Seal Kit,Semi-finished,BHCL-Delhi,286,768,2602.66
+MAT1019,Gasket Sheet,Semi-finished,BHCL-Kolkata,387,4,2145.31
+MAT1020,Washer Pack,Consumable,BHCL-Mumbai,416,217,1188.33
+MAT1021,Bolt M10 x 30,Component,BHCL-Mumbai,102,502,687.34
+MAT1022,Nut M10,Raw Material,BHCL-Mumbai,329,766,1754.31
+MAT1023,Spring Coil,Component,BHCL-Delhi,459,397,4720.26
+MAT1024,Pin Dowel,Semi-finished,BHCL-Mumbai,266,794,1683.69
+MAT1025,Chain Link,Semi-finished,BHCL-Delhi,301,392,2642.07
+MAT1026,Pulley Assembly,Component,BHCL-Mumbai,237,206,3544.79
+MAT1027,Belt Conveyor,Component,BHCL-Kolkata,429,14,1881.79
+MAT1028,Motor Shaft,Component,BHCL-Kolkata,90,553,4861.73
+MAT1029,Gearbox Unit,Semi-finished,BHCL-Bangalore,206,460,4815.99
+MAT1030,Valve Assembly,Semi-finished,BHCL-Kolkata,64,690,1333.73
+MAT1031,Pump Housing,Raw Material,BHCL-Bangalore,350,574,2536.52
+MAT1032,Filter Element,Raw Material,BHCL-Kolkata,114,742,1574.3
+MAT1033,Hose Assembly,Semi-finished,BHCL-Delhi,394,240,1495.72
+MAT1034,Cable Loom,Component,BHCL-Kolkata,376,563,280.75
+MAT1035,Connector Pin,Component,BHCL-Bangalore,58,95,3086.87
+MAT1036,Capacitor 100µF,Raw Material,BHCL-Bangalore,393,733,2563.13
+MAT1037,Resistor 1kΩ,Semi-finished,BHCL-Mumbai,178,484,352.25
+MAT1038,Transistor NPN,Raw Material,BHCL-Delhi,185,406,1465.37
+MAT1039,Relay Module,Raw Material,BHCL-Kolkata,112,230,4550.5
+MAT1040,Control Board,Consumable,BHCL-Mumbai,188,748,1273.85
+MAT1041,Paint Enamel Red,Consumable,BHCL-Kolkata,130,654,809.98
+MAT1042,Paint Thinner,Consumable,BHCL-Kolkata,441,170,2498.32
+MAT1043,Grinding Wheel,Component,BHCL-Mumbai,212,540,4929.69
+MAT1044,Welding Rod,Semi-finished,BHCL-Mumbai,468,35,1286.07
+MAT1045,Electrode,Semi-finished,BHCL-Mumbai,338,524,3393.46
+MAT1046,Safety Glove,Semi-finished,BHCL-Mumbai,428,159,3831.94
+MAT1047,Work Boot,Semi-finished,BHCL-Mumbai,310,698,1264.42
+MAT1048,Safety Helmet,Consumable,BHCL-Kolkata,280,242,3668.26
+MAT1049,Apron Industrial,Component,BHCL-Mumbai,90,85,1902.14
+MAT1050,Cloth Wiping,Component,BHCL-Delhi,77,795,3198.3

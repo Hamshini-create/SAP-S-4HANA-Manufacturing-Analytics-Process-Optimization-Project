@@ -1,0 +1,14 @@
+Metric,Value,Status
+Total Materials,50,Normal
+Critical Stock (Below Reorder),17,Critical
+Total Inventory Value,"₹53,399,673.84",Normal
+Total Production Orders,50,Normal
+Delayed Orders,40,Critical
+Average Delay (Days),9.4,Critical
+Total Vendors,50,Warning
+Avg On-Time Delivery %,84.2,Good
+Total PO Value,"₹2,306,940.49",Normal
+Total Inspections,50,Normal
+Overall Rejection Rate %,8.49,Critical
+Top Defect Type,Dimension Mismatch,Critical
+Total Rejected Units,"2,353",Critical
